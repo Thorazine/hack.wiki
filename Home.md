@@ -17,7 +17,7 @@ Well, I went back to the basics and found that all parts of a url are part of a 
 
 ## But what about custom modules
 
-Yes, what about them. Well, those are possible too. Hack is easily extended bij just extending on the base classes. Each method is also split into sections with callbacks. This makes it easy to replace an entire function or just a piece of it. By using this method you can do a lot with very little code or a lot with lots of code. Use it as you like.
+Yes, what about them. Well, those are possible too. Hack is easily extended by just extending on the base classes. Each method is also split into sections with callbacks. This makes it easy to replace an entire function or just a piece of it. By using this method you can do a lot with very little code or a lot with lots of code. Use it as you like.
 
 
 This wiki will show you how it works.
