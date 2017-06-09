@@ -5,7 +5,7 @@ Hack is a content management system with a templateable page variable builder. I
 - Backend templates
 - Client input
 
-The theory behind the system is that no page is the same. And I felt that all the systems forgot that and tried to force you into place where you don't want to be. That place for me was making exceptions in the code and output to just make it work. 
+The theory behind the system is that no page is the same. And I felt that all the systems forgot that and tried to force you into place where you don't want to be. That place for me was making exceptions in the code and output to just "make it work". 
 
 
 ## Front end templates
