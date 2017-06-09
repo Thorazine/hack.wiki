@@ -22,7 +22,7 @@ echo $page->image->has(); // will return a boolean based on existence
 ## Backend templates
 Usually you build your CMS pages to have a certain amount of inputs that you can reuse. The problem usually is that one page is not like the other. So you make the best of it and do funky things in a wysiwig, make some things static and voila, you did it again... You made compromises.
 
-Backend templates make sure you do not need to compromise anymore. The basic jist of it is that Hack can treat every url as a new template. And for each url you are able to create a complete new set of inputs you need for that page. But seeing you can make templates you can also group everything in a template. For instance, a user overview page is the same for every user. So Hack is smart enough to group those together for a quick overview. This way there are no more compromises and you never have to say no again and can create your pages the way you need to, flexible.
+Backend templates make sure you do not need to compromise anymore. The basic jist of it is that Hack can treat every url as a new template. And for each url you are able to create a complete new set of inputs you need for that page. But seeing you can make templates you can also group everything in a template. For instance, a user overview page is the same for every user. So Hack is smart enough to group those together for a quick overview. This way there are no more compromises and you never have to say no again and can create your pages the way you need to, flexible and without compromise.
 
 
 ## Client input
