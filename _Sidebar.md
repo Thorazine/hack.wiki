@@ -3,8 +3,21 @@
 
 ## Getting started
 
-## Modules
-[Text-Module](Text-Module)
+## Builders
+[Carousel](Carousel-Builder)
+
+[Forms](Forms-Builder)
+
+[Images](Images-Builder)
+
+[Menus](Menus-Builder)
+
+[Textareas](Textareas-Builder)
+
+[Texts](Texts-Builder)
+
+[Wysiwygs](Wysiwygs-Builder)
+
 
 ## Input
 [aspect-ratio](aspect-ratio-input)
