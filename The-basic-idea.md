@@ -1,4 +1,3 @@
-# Welcome to Hack
 Hack is a content management system with buildable templatable pages. Hack is built in 3 organisational layers:
 
 - Backend
