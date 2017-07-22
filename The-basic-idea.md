@@ -12,8 +12,8 @@ Hack focusses on the backend by providing an easy way to create fully customizab
 - Add input fields (builders) to that template 
 - Use the template to create a page
 
-All templates are reusable within the site, all templates can have unlimited builders. 
-All sites can have unlimited pages, every page has a template.
+All templates are reusable within the site. All templates can have unlimited builders. 
+All sites can have unlimited pages. Every page has a template.
 
 
 ## How does this help
