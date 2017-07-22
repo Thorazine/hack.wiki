@@ -4,4 +4,5 @@
 ## Getting started
 
 ## Modules
+[Text-Module](Text-Module)
  
