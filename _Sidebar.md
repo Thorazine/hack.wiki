@@ -20,6 +20,8 @@
 
 
 ## Input
+[Default input options](input-default)
+
 [aspect-ratio](aspect-ratio-input)
 
 [carousel](carousel-input)
