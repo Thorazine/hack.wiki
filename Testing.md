@@ -5,4 +5,4 @@ After following the initial step you are ready to run the integration test.
 - Go to [project folder]/vendor/thorazine/hack/src
 - run ```../../../vendor/bin/phpunit```
 
-All test should obviously be green. This, however, also depends on your ability to setup the system.
+All test should obviously be green. This, however, this also depends on your ability to setup the system.
