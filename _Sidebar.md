@@ -20,6 +20,8 @@
 
 
 ## Input
+[What is an input](what-is-an-input)
+
 [Default input options](input-default)
 
 [aspect-ratio](aspect-ratio-input)
