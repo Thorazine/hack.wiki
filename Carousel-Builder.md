@@ -6,9 +6,9 @@ In blade the Carousel Builder should be requested something like this:
 
 ```php
 @if(@$page->{'the_name_you_gave_the_input'}->carouselImages)
-	@foreach($page->{'the_name_you_gave_the_input'}->carouselImages as $carouselImage) 
-		<img src="{{ $carouselImage }}" title="{{ $carouselImage->gallery->title }}">
-	@endforeach
+    @foreach($page->{'the_name_you_gave_the_input'}->carouselImages as $carouselImage) 
+	<img src="{{ $carouselImage }}" title="{{ $carouselImage->gallery->title }}">
+    @endforeach
 @endif
 ```
 
