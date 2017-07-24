@@ -5,7 +5,7 @@ If you go to ```config/cms/builders``` you will find a list of all available bui
 ```php
 <?php
 
-namespace Thorazine\Hack\Models\Builders;
+namespace App\Models\Builders;
 
 use Thorazine\Hack\Models\Builders\Carousel as BaseCarousel;
 
@@ -17,7 +17,7 @@ class Carousel extends BaseCarousel
     public function __construct()
     {
         parent::__construct();
-        $this->child = $child;
+        $this->child = $this;
     }
 }
 ```
