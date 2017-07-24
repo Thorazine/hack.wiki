@@ -1,10 +1,10 @@
-Hack is a content management system with buildable templatable pages. Hack is built in 3 organisational layers:
+Hack is a content management system with buildable templatable pages. Hack is built for 3 organisational layers:
 
 - Backend
 - Frontend
 - Client
 
-Hack focusses on the backend by providing an easy way to create fully customizable pages and it's ever changing input.
+Hack focusses on the backend by providing an easy way to create fully customizable pages and input fields per page.
 
 ## How does it work
 - Create a site
@@ -17,4 +17,4 @@ All sites can have unlimited pages. Every page has a template.
 
 
 ## How does this help
-A website is constantly moving. So to be able to keep up with that tempo you need a flexible system that can handle the adjustments instantly. Hack provides exactly that by taking the pain out of exceptions that must be made while programming.
+Hack is built to be able to make changes easy and instantly. Little coding is required for big changes which will save you time. This time can now be redirected to better frontend work and design.
