@@ -5,13 +5,11 @@
 
 ## Getting started
 
+[Extending Modules](extending-modules)
 
-## Extending
-[Modules](extending-modules)
+[Extending Models](extending-models)
 
-[Models](extending-models)
-
-[Builder](extending-builders)
+[Extending Builder](extending-builders)
 
 ## Builders
 [What is a Builder](what-is-a-builder)
