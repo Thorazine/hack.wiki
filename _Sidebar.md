@@ -4,7 +4,7 @@
 [Testing](testing)
 
 ## Getting started
-[Installation and setup](installation-and-setup)
+[Installation and setup](manual-installation-and-setup)
 
 [Extending Modules](extending-modules)
 
