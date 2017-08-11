@@ -1,4 +1,5 @@
 ## Installing Hack
+Please note that the manual setup can be avoided by running the simple setup as defined on the [main page](https://github.com/Thorazine/hack)
 
 Run
 ```
