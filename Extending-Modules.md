@@ -7,7 +7,7 @@ In your ```routes/cms``` there is an example of how to add a route. But be sure 
 
 namespace App\Http\Controllers\Cms;
 
-use Thorazine\Hack\Http\Controllers\Cms\CarouselController as CarouselController;
+use Thorazine\Hack\Http\Controllers\Cms\CarouselController as BaseCarouselController;
 use Thorazine\Hack\Models\Carousel;
 
 class CarouselController extends BaseCarouselController
