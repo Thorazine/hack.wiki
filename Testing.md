@@ -3,7 +3,7 @@ Testing the application is done locally. But I also wanted to make some tests to
 After following the initial steps of installment you are ready to run the integration tests:
 
 - Go to [project folder]/vendor/thorazine/hack/src
-- run ```../../../vendor/bin/phpunit```
+- run ```../../../bin/phpunit ./```
 
 All test should obviously be green. Any problems within the test will have a tip or requirement output where possible.
 
